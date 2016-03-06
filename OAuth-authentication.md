@@ -8,3 +8,6 @@ The google projects are setup in the console.developers.google.com dashboard for
 
 ### Keys & Secrets
 There is Secure Note saved in Lastpass that has all of the keys and secrets recorded for each of the apps.
+
+### Callbacks
+Callbacks from the third parties after authentication/authorization are handled in the app/controllers/users/omniauth_callback_controller.rb. This controller is declared for use with devise in the routes.rb file
